@@ -1,0 +1,834 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="urn:absolute:h/"
+     xml:base="urn:absolute:h/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.university.it/uni-ontology">
+        <owl:versionIRI rdf:resource="http://www.university.it/uni-ontology"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.university.it/uni-ontology#afferisceA -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#afferisceA">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#haDocente"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Docente"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Dipartimento"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#appartieneA -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#appartieneA">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#siComponeDi"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Curriculum"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#appartieneaCdl -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#appartieneaCdl">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#haCurriculum"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Curriculum"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#completaCon -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#completaCon">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#necessariaPerCompletare"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#ProvaFinale"/>
+    </owl:ObjectProperty>
+    
+
+    <!-- http://www.university.it/uni-ontology#haCdl -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#haCdl">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#haDipartimento"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Dipartimento"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#haComeObiettiviFormativi -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#haComeObiettiviFormativi">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#sonoObiettiviFormativiDi"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#haCurriculum -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#haCurriculum">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#appartieneaCdl"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Curriculum"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#haDipartimento -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#haDipartimento">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#haCdl"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Dipartimento"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#haDocente -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#haDocente">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#afferisceA"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Dipartimento"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Docente"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#haModulo -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#haModulo">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#moduloDella"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#haResponsabile -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#haResponsabile">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#responsabileDi"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Docente"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#haSboccoOccupazionale -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#haSboccoOccupazionale">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#sboccoOccupazionaleDi"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Curriculum"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#SboccoOccupazionale"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#include -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#include">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#inclusoIn"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#AltraAttivita"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Esercitazione"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Laboratorio"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Lezione"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+    <!-- http://www.university.it/uni-ontology#inclusoIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#inclusoIn">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#include"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#AltraAttivita"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Esercitazione"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Laboratorio"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Lezione"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+    </owl:ObjectProperty>
+
+
+    <!-- http://www.university.it/uni-ontology#insegna -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#insegna">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#insegnataDa"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Docente"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#insegnataDa -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#insegnataDa">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#insegna"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Docente"/>
+    </owl:ObjectProperty>
+    
+
+    <!-- http://www.university.it/uni-ontology#moduloDella -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#moduloDella">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#haModulo"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+    </owl:ObjectProperty>
+
+
+    <!-- http://www.university.it/uni-ontology#necessariaPerCompletare -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#necessariaPerCompletare">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#completaCon"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#ProvaFinale"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+    </owl:ObjectProperty>
+    
+    
+
+
+    <!-- http://www.university.it/uni-ontology#offreDoppioTitoloCon -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#offreDoppioTitoloCon">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#UniversitaEsterna"/>
+    </owl:ObjectProperty>
+
+
+    <!-- http://www.university.it/uni-ontology#responsabileDi -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#responsabileDi">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#haResponsabile"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Docente"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#sboccoOccupazionaleDi -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#sboccoOccupazionaleDi">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#haSboccoOccupazionale"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#SboccoOccupazionale"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Curriculum"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#siComponeDi -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#siComponeDi">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#appartieneA"/>
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Curriculum"/>
+        <rdfs:range rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#sonoObiettiviFormativiDi -->
+
+    <owl:ObjectProperty rdf:about="http://www.university.it/uni-ontology#sonoObiettiviFormativiDi">
+        <owl:inverseOf rdf:resource="http://www.university.it/uni-ontology#haComeObiettiviFormativi"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.university.it/uni-ontology#abbreviazione -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#abbreviazione">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Dipartimento"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#ambito -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#ambito">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#anno -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#anno">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#cfu -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#cfu">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#citta -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#citta">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Dipartimento"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#UniversitaEsterna"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#classeDiLaurea -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#classeDiLaurea">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#codice -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#codice">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Curriculum"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Materia"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Modulo"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#competenze -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#competenze">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#SboccoOccupazionale"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#descrizione -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#descrizione">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#AltraAttivita"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Esercitazione"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Laboratorio"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Lezione"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#ProvaFinale"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#documento -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#documento">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#AltraAttivita"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Curriculum"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Dipartimento"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Docente"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Esercitazione"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Laboratorio"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Lezione"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Materia"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Modulo"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#ObiettiviFormativiCDL"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#ObiettiviFormativiModulo"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#ProvaFinale"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#SboccoOccupazionale"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#UniversitaEsterna"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#durata -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#durata">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#email -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#email">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Dipartimento"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Docente"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#funzioni -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#funzioni">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#SboccoOccupazionale"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#indirizzo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#indirizzo">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Dipartimento"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#libriRaccomandati -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#libriRaccomandati">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#nome -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#nome">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#AltraAttivita"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Curriculum"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Dipartimento"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Docente"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Esercitazione"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Laboratorio"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Lezione"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Materia"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Modulo"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#ObiettiviFormativiCDL"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#ObiettiviFormativiModulo"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#ProvaFinale"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#SboccoOccupazionale"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#UniversitaEsterna"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#obiettiviCorso -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#obiettiviCorso">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#ObiettiviFormativiCDL"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#obiettiviModulo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#obiettiviModulo">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#ObiettiviFormativiModulo"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#oreDedicateAllaDidattica -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#oreDedicateAllaDidattica">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#oreDedicateAlloStudio -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#oreDedicateAlloStudio">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#pec -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#pec">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Dipartimento"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#politicaDiAmmissione -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#politicaDiAmmissione">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#ruoloAccademico -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#ruoloAccademico">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Docente"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#sbocchoLavorativo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#sbocchoLavorativo">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#SboccoOccupazionale"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#sede -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#sede">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Curriculum"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#semestre -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#semestre">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#ssd -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#ssd">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#stato -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#stato">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#UniversitaEsterna"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#telefono -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#telefono">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Dipartimento"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Docente"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#tipoDiAttivita -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#tipoDiAttivita">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#tipoMateria -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#tipoMateria">
+        <rdfs:domain rdf:resource="http://www.university.it/uni-ontology#Materia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#url -->
+
+    <owl:DatatypeProperty rdf:about="http://www.university.it/uni-ontology#url">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Dipartimento"/>
+                    <rdf:Description rdf:about="http://www.university.it/uni-ontology#Docente"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+    <!-- http://www.university.it/uni-ontology#CorsoDiLaurea -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#CorsoDiLaurea">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.university.it/uni-ontology#haComeObiettiviFormativi"/>
+                <owl:allValuesFrom rdf:resource="http://www.university.it/uni-ontology#ObiettiviFormativiCDL"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#CorsoDiLaurea-LM -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#CorsoDiLaurea-LM">
+        <rdfs:subClassOf rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#CorsoDiLaurea-LMCU -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#CorsoDiLaurea-LMCU">
+        <rdfs:subClassOf rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#CorsoDiLaurea-LT -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#CorsoDiLaurea-LT">
+        <rdfs:subClassOf rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#Curriculum -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#Curriculum"/>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#Dipartimento -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#Dipartimento"/>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#Docente -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#Docente"/>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#Esercitazione -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#Esercitazione">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.university.it/uni-ontology#inclusoIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+
+    <!-- http://www.university.it/uni-ontology#Laboratorio -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#Laboratorio">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.university.it/uni-ontology#inclusoIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#Lezione -->
+    
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#Lezione">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.university.it/uni-ontology#inclusoIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+
+    <!-- http://www.university.it/uni-ontology#AltraAttivita -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#AltraAttivita">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.university.it/uni-ontology#inclusoIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+
+    <!-- http://www.university.it/uni-ontology#Materia -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#Materia"/>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#Modulo -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#Modulo">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.university.it/uni-ontology#haComeObiettiviFormativi"/>
+                <owl:allValuesFrom rdf:resource="http://www.university.it/uni-ontology#ObiettiviFormativiModulo"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#ObiettiviFormativiCDL -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#ObiettiviFormativiCDL">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.university.it/uni-ontology#sonoObiettiviFormativiDi"/>
+                <owl:allValuesFrom rdf:resource="http://www.university.it/uni-ontology#CorsoDiLaurea"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+
+    <!-- http://www.university.it/uni-ontology#ObiettiviFormativiModulo -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#ObiettiviFormativiModulo">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.university.it/uni-ontology#sonoObiettiviFormativiDi"/>
+                <owl:allValuesFrom rdf:resource="http://www.university.it/uni-ontology#Modulo"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+
+    <!-- http://www.university.it/uni-ontology#ProvaFinale -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#ProvaFinale"/>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#ProfessionalOpportunity -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#SboccoOccupazionale"/>
+    
+
+
+    <!-- http://www.university.it/uni-ontology#UniversitaEsterna -->
+
+    <owl:Class rdf:about="http://www.university.it/uni-ontology#UniversitaEsterna"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
